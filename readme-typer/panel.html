@@ -1,0 +1,26 @@
+<!doctype html><meta charset="utf-8"><title>README Human Typer</title>
+<style>
+:root{color-scheme:dark}body{margin:0;padding:12px;font:13px system-ui;background:#14161a;color:#e6e8ec}
+input,select,textarea,button{font:inherit;background:#1b1f26;color:inherit;border:1px solid #2b3038;border-radius:6px;padding:6px;box-sizing:border-box}
+textarea,select,.w{width:100%}textarea{height:220px;font:12px monospace}div{display:flex;gap:6px;margin:8px 0;flex-wrap:wrap;align-items:center}
+input[type=number]{width:70px}pre{white-space:pre-wrap;font-size:11px;color:#9aa3b2}
+</style>
+<select id="list" size="6"></select>
+<div><button id="new">New</button><button id="del">Delete</button><button id="grab">Load from editor</button><input id="files" type="file" multiple accept=".md,.txt"></div>
+<input id="name" class="w" placeholder="Document name">
+<textarea id="code" spellcheck="false" placeholder="Markdown. Put <!--preview--> on its own line to show the preview there."></textarea>
+<div><button id="addPlay">Add preview point</button><button id="ai">AI revisions</button><button id="aiAll">Prepare all</button></div>
+<pre id="revs"></pre>
+<div>WPM <input id="wpm" type="number" min="5" max="150" value="55"> Mistakes % <input id="mist" type="number" min="0" max="10" value="3"> Go back % <input id="back" type="number" min="0" max="100" value="60"> </div>
+<div><button id="start">Start</button><button id="pause">Pause</button><button id="resume">Resume</button><button id="stop">Stop</button></div>
+<div id="status">Ready</div>
+<div id="err" style="color:#f08a9a"></div>
+<input id="key" class="w" type="password" placeholder="Groq API key">
+<input id="model" class="w" value="openai/gpt-oss-120b" list="models">
+<datalist id="models">
+  <option value="openai/gpt-oss-120b">
+  <option value="openai/gpt-oss-20b">
+  <option value="llama-3.3-70b-versatile">
+  <option value="llama-3.1-8b-instant">
+</datalist>
+<script src="panel.js"></script>
