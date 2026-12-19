@@ -1,0 +1,108 @@
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #f9f9f9;
+  color: #222;
+}
+
+.app {
+  width: 260px;
+  padding: 16px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.title {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.status {
+  font-size: 12px;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-weight: 500;
+}
+
+.status--stopped {
+  background: #eee;
+  color: #666;
+}
+
+.status--running {
+  background: #e6f4ea;
+  color: #137333;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  margin-bottom: 4px;
+}
+
+.label {
+  color: #555;
+}
+
+.value {
+  font-weight: 600;
+}
+
+input[type="range"] {
+  width: 100%;
+  margin: 4px 0 2px;
+}
+
+.hint {
+  font-size: 11px;
+  color: #888;
+  margin-bottom: 12px;
+}
+
+.buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.btn {
+  flex: 1;
+  padding: 8px 0;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.btn--primary {
+  background: #1a73e8;
+  color: white;
+}
+
+.btn--primary:disabled {
+  background: #a8c7fa;
+  cursor: default;
+}
+
+.btn--stop {
+  background: #e8eaed;
+  color: #333;
+}
+
+.btn--stop:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.note {
+  font-size: 11px;
+  color: #b00020;
+  margin-top: 10px;
+  min-height: 14px;
+}

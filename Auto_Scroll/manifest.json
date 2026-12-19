@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Casual Browsing Simulator",
+  "version": "1.2",
+  "description": "Simulates casual mouse movement and scrolling on a webpage. No clicks, no typing, no selection.",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Casual Browsing Simulator"
+  }
+}
